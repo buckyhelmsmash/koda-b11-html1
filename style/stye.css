@@ -1,0 +1,76 @@
+body {
+    color: whitesmoke;
+    background-color: black;
+}
+
+section {
+    text-align: center;
+}
+
+.small {
+    font-size: small;
+}
+
+.center {
+    text-align: center;
+}
+
+.code-block {
+    width: 20ch;
+}
+
+.square-list {
+    list-style-type: square;
+}
+
+.hiragana-item {
+    list-style-type: hiragana;
+}
+
+.disclosure-item {
+    list-style-type: disclosure-open;
+}
+
+.roman-item {
+    list-style-type: lower-roman;
+}
+
+@counter-style animal {
+    system: fixed;
+    symbols: 🐵 🐶 🐺 🦊 🦝 🐱 🦁 🐯 🐮 🐷 🐹 🐰 🐻 🐻‍❄️ 🐨 🐼 🐔 🦉 🐸 🐊 🐢 🪰;
+    suffix: " ";
+}
+
+@counter-style fruit {
+    system: fixed;
+    symbols: 🍎 🍌 🍇 🍉 🍓 🍒 🍑 🍍 🥝 🥭 🍊 🍋;
+    suffix: " ";
+}
+
+@counter-style weather {
+    system: fixed;
+    symbols: ☀️ 🌤️ ⛅ 🌧️ ⛈️ 🌈 ❄️ ☁️ 🌪️ 🌫️;
+    suffix: " ";
+}
+
+@counter-style music {
+    system: fixed;
+    symbols: 🎹 🥁 🎸 🎺 🎻 🎷 🪗 🎤 🎧 🎶;
+    suffix: " ";
+}
+
+ul {
+    list-style-type: animal;
+}
+
+.fruit-list {
+    list-style-type: fruit;
+}
+
+.weather-list {
+    list-style-type: weather;
+}
+
+.music-list {
+    list-style-type: music;
+}
