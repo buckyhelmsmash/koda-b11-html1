@@ -32,6 +32,6 @@ On index.html there's no new UI update or changes, after updating the obselete H
 
 ![triumph.html](triumph.png)
 
-I've don some changes in /dictionary/triumph.html for the list style type, below the latest UI changes
+I've don some changes in /dictionary/triumph.html for the list style type using inline CSS, below the latest UI changes
 
 ![new triumph.html](triumph-obselete.png)
